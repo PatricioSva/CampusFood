@@ -1,78 +1,100 @@
-# CampusFood 🍽️
 
-**Protótipo acadêmico de consulta de alimentação universitária**, desenvolvido durante a graduação em Ciência da Computação no UNIESP.
+# CampusFood
 
-O CampusFood reúne, em uma interface simples, estabelecimentos, cardápios e produtos organizados por categoria e faixa de preço. A proposta é ajudar o estudante a encontrar opções de alimentação e consultar informações antes de escolher onde comer.
+**University Dining Platform | HTML5 & CSS3**
 
-## Acesse o projeto
+CampusFood is an academic web development project created
+within the Computer Science program at UNIESP.
 
-🌐 [Visualizar CampusFood](https://patriciosva.github.io/CampusFood/)
+The platform was designed to help university students
+explore dining establishments, browse digital menus
+and discover food options by category and price range.
 
-💻 [Código-fonte](https://github.com/PatricioSva/CampusFood)
+## Live Demo
 
-## Funcionalidades
+- [Explore CampusFood](https://patriciosva.github.io/CampusFood/)
+- [Source Code](https://github.com/PatricioSva/CampusFood)
 
-- Página inicial com estabelecimentos em destaque.
-- Três cardápios demonstrativos: Cantina Central, Café Universitário e Restaurante Campus.
-- Categorias **Até R$ 10**, **Almoço**, **Café**, **Lanches**, **Doces** e **Bebidas**.
-- Navegação entre páginas e seções por links e âncoras.
-- Layout adaptável a desktop e celular com CSS Grid, Flexbox e media queries.
-- Tela de login **demonstrativa** (sem autenticação ou armazenamento de credenciais).
+## Features
 
-> **Aviso:** este projeto é um protótipo acadêmico. Estabelecimentos, localizações, avaliações, horários, preços e disponibilidade são **dados ilustrativos**, não informações oficiais nem atualizadas em tempo real. A seleção de categorias utiliza âncoras e a pseudoclasse CSS `:target`; não realiza consultas a banco de dados.
+- Homepage featuring dining establishments.
+- Three demonstration restaurant menus.
+- Food categories and affordable meal options.
+- Navigation through relative links and anchors.
+- Responsive desktop and mobile layouts.
+- Demonstration login interface.
 
-## Tecnologias
+## Technology Stack
 
-- **HTML5:** estrutura semântica, navegação, formulários e organização dos conteúdos.
-- **CSS3:** identidade visual, componentes, layout responsivo e exibição de categorias via `:target`.
-- **Sem JavaScript**, conforme a proposta acadêmica desta versão.
+| Technology | Application |
+|---|---|
+| HTML5 | Semantic structure, forms and navigation |
+| CSS3 | Visual identity and interface styling |
+| CSS Grid | Structured page layouts |
+| Flexbox | Flexible component alignment |
+| Media Queries | Responsive design |
+| CSS :target | Category-based content display |
+| Git | Version control |
+| GitHub Pages | Static website hosting |
 
-## Executar localmente
+## Technical Decisions
 
-1. Baixe ou clone este repositório.
-2. Abra o arquivo `index.html` no navegador. Não é necessário instalar dependências.
-3. Opcionalmente, abra a pasta no VS Code e utilize a extensão **Live Server**.
+- Modular CSS architecture for easier maintenance.
+- Relative paths for local and hosted environments.
+- Category navigation implemented without JavaScript.
+- Static content without database dependencies.
+- Login interface designed exclusively for demonstration.
 
-## Estrutura
+## Running Locally
 
-```text
-CampusFood/
-├── index.html
-├── Cardápio/
-│   ├── cardapio.html
-│   ├── cafe-universitario.html
-│   └── restaurante-campus.html
-├── Estabelecimentos/
-│   └── estabelecimentos.html
-├── paginas/
-│   ├── categorias.html
-│   └── login.html
-└── css/
-    ├── style.css
-    ├── cardapio.css
-    ├── categorias.css
-    └── estabelecimentos.css
+Clone the repository:
+
+```bash
+git clone https://github.com/PatricioSva/CampusFood.git
+cd CampusFood
 ```
 
-## Decisões de implementação
+Open index.html in a web browser.
 
-- Arquivos CSS específicos complementam o `style.css` para facilitar a manutenção.
-- Links relativos permitem abrir as páginas localmente ou hospedá-las em um site estático.
-- A página de categorias utiliza `:target` para mostrar o grupo selecionado sem JavaScript.
-- O formulário de login existe somente para demonstração de interface. **Não realiza login real.**
-- Produtos e preços são mantidos manualmente nos arquivos HTML, sem atualização automática.
+Alternatively, use the Live Server extension
+in Visual Studio Code.
 
-## Próximas melhorias
+No additional dependencies are required.
 
-- Substituir dados fictícios por informações autorizadas e verificadas.
-- Centralizar cadastro de produtos e preços em uma fonte de dados.
-- Implementar pesquisa e autenticação reais, se o escopo futuro permitir tecnologias adicionais.
-- Aprimorar acessibilidade, testes de navegação e interface mobile.
+## Project Scope
 
-## Créditos
+CampusFood is a static academic prototype.
 
-**Liderança, arquitetura e desenvolvimento principal:** Alysson Henrique Patrício da Silva ([@PatricioSva](https://github.com/PatricioSva)).
+The application does not implement real authentication,
+payment processing, database integration or live search.
 
-**Equipe acadêmica:** Ana Lúcia, Bya, João Vitor, Neto e Samuel.
+Establishments, prices, ratings, opening hours and
+availability are illustrative and should not be
+interpreted as verified commercial information.
 
-Desenvolvido como atividade acadêmica no **UNIESP**. Os créditos acima não atribuem tarefas técnicas específicas aos demais integrantes.
+## Future Improvements
+
+- Integration with verified restaurant information.
+- Centralized product and menu management.
+- Search functionality.
+- Authentication and database integration.
+- Accessibility improvements.
+- Expanded mobile usability testing.
+
+## Project Team
+
+**Project Leadership, Architecture and Primary Development**
+
+Alysson Henrique Patrício da Silva
+([@PatricioSva](https://github.com/PatricioSva))
+
+**Academic Team**
+
+- Ana Lúcia
+- Bya
+- João Vitor
+- Neto
+- Samuel
+
+Developed as an academic project within the
+Computer Science program at UNIESP.
