@@ -1,68 +1,68 @@
 
 /* =====================================
-   CAMPUS FOOD - CATEGORIAS
+   CAMPUS FOOD - CATEGORIES
 ===================================== */
 
-/* PÁGINA PRINCIPAL */
+/* MAIN PAGE */
 
-.pagina-categorias {
+.categories-page {
     max-width: 1100px;
     min-height: 65vh;
     margin: 0 auto;
     padding: 55px 6%;
 }
 
-.categorias-introducao {
+.categories-intro {
     margin-bottom: 30px;
 }
 
-.categorias-introducao h1 {
-    color: var(--marrom);
+.categories-intro h1 {
+    color: var(--brown);
     font-size: 36px;
     margin: 10px 0;
 }
 
-.categorias-introducao p {
+.categories-intro p {
     margin-top: 10px;
 }
 
-/* AVISO DO PROTÓTIPO */
+/* PROTOTYPE NOTICE */
 
-.aviso-categorias {
+.categories-notice {
     padding: 12px;
     background-color: white;
-    border-left: 4px solid var(--laranja);
+    border-left: 4px solid var(--orange);
     border-radius: 6px;
     font-size: 14px;
 }
 
-/* NAVEGAÇÃO ENTRE CATEGORIAS */
+/* CATEGORY NAVIGATION */
 
-.filtros-categorias {
+.category-filters {
     display: flex;
     flex-wrap: wrap;
     gap: 12px;
     margin-bottom: 35px;
 }
 
-.filtros-categorias a {
+.category-filters a {
     background-color: white;
     border: 1px solid #E9D5BD;
     border-radius: 9px;
     padding: 12px 17px;
 
     font-weight: bold;
-    color: var(--marrom);
+    color: var(--brown);
 }
 
-.filtros-categorias a:hover {
-    background-color: var(--amarelo);
-    border-color: var(--laranja);
+.category-filters a:hover {
+    background-color: var(--yellow);
+    border-color: var(--orange);
 }
 
-/* MOSTRAR CATEGORIA SELECIONADA */
+/* DISPLAY SELECTED CATEGORY */
 
-.grupo-categoria {
+.category-group {
     display: none;
     padding: 28px;
 
@@ -71,22 +71,22 @@
     border: 1px solid #E9D5BD;
 }
 
-.grupo-categoria:target {
+.category-group:target {
     display: block;
 }
 
-.grupo-categoria h2 {
-    color: var(--marrom);
+.category-group h2 {
+    color: var(--brown);
     margin-bottom: 12px;
 }
 
-.grupo-categoria > p {
+.category-group > p {
     margin-bottom: 20px;
 }
 
-/* ESTABELECIMENTOS DA CATEGORIA */
+/* CATEGORY RESTAURANTS */
 
-.resultados {
+.results {
     display: grid;
     grid-template-columns: repeat(2, 1fr);
 
@@ -94,9 +94,9 @@
     margin-top: 20px;
 }
 
-/* CARD DO ESTABELECIMENTO */
+/* RESTAURANT CARD */
 
-.resultado {
+.result {
     padding: 22px;
 
     border: 1px solid #E9D5BD;
@@ -105,72 +105,72 @@
     background-color: #FFF9EF;
 }
 
-.resultado h3 {
-    color: var(--vermelho);
+.result h3 {
+    color: var(--red);
     font-size: 21px;
     margin-bottom: 12px;
 }
 
-.resultado p {
+.result p {
     margin-bottom: 12px;
 }
 
-.resultado ul {
+.result ul {
     padding-left: 22px;
     margin-bottom: 22px;
 }
 
-.resultado li {
+.result li {
     margin-bottom: 9px;
 }
 
-/* BOTÃO PARA VER CARDÁPIO */
+/* VIEW MENU BUTTON */
 
-.botao-categoria {
+.category-button {
     display: inline-block;
 
     padding: 11px 16px;
     border-radius: 8px;
 
-    background-color: var(--vermelho);
+    background-color: var(--red);
     color: white;
     font-weight: bold;
 }
 
-.botao-categoria:hover {
-    background-color: var(--laranja);
-    color: var(--marrom);
+.category-button:hover {
+    background-color: var(--orange);
+    color: var(--brown);
 }
 
-/* OBSERVAÇÕES */
+/* NOTES */
 
-.observacao {
+.note {
     margin-top: 20px;
     font-size: 14px;
     color: #654B40;
 }
 
-/* RESPONSIVIDADE */
+/* RESPONSIVE DESIGN */
 
 @media (max-width: 700px) {
 
-    .pagina-categorias {
+    .categories-page {
         padding: 35px 5%;
     }
 
-    .categorias-introducao h1 {
+    .categories-intro h1 {
         font-size: 29px;
     }
 
-    .grupo-categoria {
+    .category-group {
         padding: 18px;
     }
 
-    .resultados {
+    .results {
         grid-template-columns: 1fr;
     }
 
-    .filtros-categorias a {
+    .category-filters a {
         font-size: 14px;
     }
 }

@@ -1,14 +1,14 @@
 
 /* =========================
-   CONFIGURAÇÕES GERAIS
+   GENERAL SETTINGS
 ========================= */
 
 :root {
-    --vermelho: #ff0a0a;
-    --amarelo: #F4B942;
-    --creme: #FFF1D6;
-    --marrom: #38251F;
-    --laranja: #E87945;
+    --red: #ff0a0a;
+    --yellow: #F4B942;
+    --cream: #FFF1D6;
+    --brown: #38251F;
+    --orange: #E87945;
 }
 
 * {
@@ -23,8 +23,8 @@ html {
 
 body {
     font-family: Arial, Helvetica, sans-serif;
-    background-color: var(--creme);
-    color: var(--marrom);
+    background-color: var(--cream);
+    color: var(--brown);
     line-height: 1.5;
 }
 
@@ -41,7 +41,7 @@ input {
 a:focus-visible,
 button:focus-visible,
 input:focus-visible {
-    outline: 3px solid var(--amarelo);
+    outline: 3px solid var(--yellow);
     outline-offset: 3px;
 }
 
@@ -66,11 +66,11 @@ input:focus-visible {
     gap: 8px;
     font-size: 21px;
     font-weight: bold;
-    color: var(--marrom);
+    color: var(--brown);
 }
 
 .logo strong {
-    color: var(--vermelho);
+    color: var(--red);
 }
 
 .logo-icon {
@@ -86,13 +86,13 @@ input:focus-visible {
 
 .nav a {
     font-size: 15px;
-    color: var(--marrom);
+    color: var(--brown);
     transition: 0.2s;
 }
 
 .nav a:hover,
-.nav .ativo {
-    color: var(--vermelho);
+.nav .active {
+    color: var(--red);
     font-weight: bold;
 }
 
@@ -110,10 +110,10 @@ input:focus-visible {
             rgba(244, 185, 66, 0.25),
             transparent 30%
         ),
-        var(--creme);
+        var(--cream);
 }
 
-.hero-texto {
+.hero-text {
     max-width: 850px;
     margin: auto;
     text-align: center;
@@ -123,8 +123,8 @@ input:focus-visible {
     display: inline-block;
     padding: 7px 14px;
     border-radius: 20px;
-    background-color: var(--amarelo);
-    color: var(--marrom);
+    background-color: var(--yellow);
+    color: var(--brown);
     font-size: 13px;
     font-weight: bold;
     margin-bottom: 20px;
@@ -133,13 +133,13 @@ input:focus-visible {
 .hero h1 {
     font-size: clamp(38px, 6vw, 65px);
     line-height: 1.05;
-    color: var(--marrom);
+    color: var(--brown);
     margin-bottom: 22px;
 }
 
 .hero h1 span {
     display: block;
-    color: var(--vermelho);
+    color: var(--red);
 }
 
 .hero p {
@@ -152,10 +152,10 @@ input:focus-visible {
 
 
 /* =========================
-   BUSCA
+   SEARCH
 ========================= */
 
-.busca {
+.search {
     max-width: 650px;
     margin: auto;
     padding: 7px;
@@ -168,26 +168,26 @@ input:focus-visible {
     box-shadow: 0 8px 25px rgba(56, 37, 31, 0.07);
 }
 
-.busca span {
+.search span {
     padding-left: 12px;
 }
 
-.busca input {
+.search input {
     flex: 1;
     border: none;
     padding: 13px 5px;
     font-size: 15px;
     background: transparent;
-    color: var(--marrom);
+    color: var(--brown);
 }
 
-.busca input:focus {
-    outline: 2px solid var(--amarelo);
+.search input:focus {
+    outline: 2px solid var(--yellow);
 }
 
-.busca button {
+.search button {
     border: none;
-    background-color: var(--vermelho);
+    background-color: var(--red);
     color: white;
     font-weight: bold;
     padding: 13px 22px;
@@ -196,18 +196,18 @@ input:focus-visible {
     transition: 0.2s;
 }
 
-.busca button:hover {
-    background-color: var(--laranja);
-    color: var(--marrom);
+.search button:hover {
+    background-color: var(--orange);
+    color: var(--brown);
 }
 
 
 /* =========================
-   SEÇÕES
+   SECTIONS
 ========================= */
 
-.categorias,
-.destaques {
+.categories,
+.featured {
     max-width: 1200px;
     margin: auto;
     padding: 60px 6%;
@@ -220,8 +220,8 @@ input:focus-visible {
     margin-bottom: 28px;
 }
 
-.mini-titulo {
-    color: var(--vermelho);
+.eyebrow {
+    color: var(--red);
     font-size: 12px;
     font-weight: bold;
     letter-spacing: 1px;
@@ -230,21 +230,21 @@ input:focus-visible {
 h2 {
     margin-top: 6px;
     font-size: 30px;
-    color: var(--marrom);
+    color: var(--brown);
 }
 
 
 /* =========================
-   CATEGORIAS
+   CATEGORIES
 ========================= */
 
-.categorias-lista {
+.category-list {
     display: grid;
     grid-template-columns: repeat(6, 1fr);
     gap: 12px;
 }
 
-.categoria {
+.category {
     padding: 20px 10px;
     background-color: white;
     border: 1px solid #E9D5BD;
@@ -261,14 +261,14 @@ h2 {
     transition: 0.2s;
 }
 
-.categoria:hover {
+.category:hover {
     transform: translateY(-3px);
-    border-color: var(--vermelho);
-    color: var(--vermelho);
+    border-color: var(--red);
+    color: var(--red);
     box-shadow: 0 8px 20px rgba(201, 54, 43, 0.1);
 }
 
-.categoria-icon {
+.category-icon {
     font-size: 28px;
 }
 
@@ -277,17 +277,17 @@ h2 {
    CARDS
 ========================= */
 
-.destaques {
+.featured {
     padding-top: 20px;
 }
 
-.ver-todos {
-    color: var(--vermelho);
+.view-all {
+    color: var(--red);
     font-weight: bold;
     font-size: 14px;
 }
 
-.ver-todos:hover {
+.view-all:hover {
     text-decoration: underline;
 }
 
@@ -297,7 +297,7 @@ h2 {
     gap: 20px;
 }
 
-.card-estabelecimento {
+.restaurant-card {
     background-color: white;
     border: 1px solid #E9D5BD;
     border-radius: 18px;
@@ -305,12 +305,12 @@ h2 {
     transition: 0.25s;
 }
 
-.card-estabelecimento:hover {
+.restaurant-card:hover {
     transform: translateY(-5px);
     box-shadow: 0 15px 30px rgba(56, 37, 31, 0.12);
 }
 
-.imagem-card {
+.card-image {
     height: 150px;
     background-color: #FCE2AE;
 
@@ -320,28 +320,28 @@ h2 {
     font-size: 60px;
 }
 
-.card-conteudo {
+.card-content {
     padding: 20px;
 }
 
-.card-topo {
+.card-header {
     display: flex;
     justify-content: space-between;
     gap: 10px;
 }
 
-.categoria-card {
+.category-badge {
     font-size: 12px;
-    color: var(--vermelho);
+    color: var(--red);
     font-weight: bold;
 }
 
-/* Seletor corrigido */
+/* Corrected selector */
 
-.card-estabelecimento h3 {
+.restaurant-card h3 {
     margin-top: 3px;
     font-size: 19px;
-    color: var(--marrom);
+    color: var(--brown);
 }
 
 .status {
@@ -350,15 +350,15 @@ h2 {
     font-weight: bold;
 }
 
-.aberto {
+.open {
     color: #27663D;
 }
 
-.fechado {
-    color: var(--vermelho);
+.closed {
+    color: var(--red);
 }
 
-.localizacao {
+.location {
     margin-top: 12px;
     color: #654B40;
     font-size: 14px;
@@ -374,34 +374,34 @@ h2 {
 .card-info span {
     padding: 5px 9px;
     border-radius: 6px;
-    background-color: var(--creme);
+    background-color: var(--cream);
     font-size: 12px;
-    color: var(--marrom);
+    color: var(--brown);
 }
 
-.botao-card {
+.card-button {
     display: block;
     text-align: center;
     padding: 11px;
     border-radius: 9px;
-    background-color: var(--vermelho);
+    background-color: var(--red);
     color: white;
     font-weight: bold;
     font-size: 14px;
     transition: 0.2s;
 }
 
-.botao-card:hover {
-    background-color: var(--laranja);
-    color: var(--marrom);
+.card-button:hover {
+    background-color: var(--orange);
+    color: var(--brown);
 }
 
 
 /* =========================
-   COMO FUNCIONA
+   HOW IT WORKS
 ========================= */
 
-.como-funciona {
+.how-it-works {
     max-width: 1200px;
     margin: 50px auto;
     padding: 50px 6%;
@@ -410,39 +410,39 @@ h2 {
     grid-template-columns: 1fr 1fr;
     gap: 60px;
 
-    background-color: var(--marrom);
+    background-color: var(--brown);
     border-radius: 25px;
     color: white;
 }
 
-.como-funciona h2 {
+.how-it-works h2 {
     color: white;
 }
 
-.como-texto p {
+.how-it-works-text p {
     margin-top: 15px;
-    color: var(--creme);
+    color: var(--cream);
     max-width: 450px;
 }
 
-.passo {
+.step {
     display: flex;
     gap: 18px;
     padding: 15px 0;
     border-bottom: 1px solid rgba(255, 255, 255, 0.12);
 }
 
-.passo > span {
-    color: var(--amarelo);
+.step > span {
+    color: var(--yellow);
     font-size: 14px;
     font-weight: bold;
 }
 
-.passo h3 {
+.step h3 {
     font-size: 16px;
 }
 
-.passo p {
+.step p {
     color: #E5D4C1;
     font-size: 14px;
     margin-top: 3px;
@@ -453,12 +453,12 @@ h2 {
    LOGIN
 ========================= */
 
-.login-pagina {
+.login-page {
     min-height: 65vh;
     padding: 60px 20px;
 }
 
-.login-caixa {
+.login-box {
     max-width: 450px;
     margin: 0 auto;
     padding: 35px;
@@ -470,30 +470,30 @@ h2 {
     box-shadow: 0 8px 25px rgba(56, 37, 31, 0.08);
 }
 
-.login-caixa h1 {
-    color: var(--marrom);
+.login-box h1 {
+    color: var(--brown);
     font-size: 30px;
     margin-bottom: 12px;
 }
 
-.login-caixa > p {
+.login-box > p {
     color: #654B40;
     font-size: 14px;
     margin-bottom: 25px;
 }
 
-.login-caixa form {
+.login-box form {
     display: flex;
     flex-direction: column;
     gap: 10px;
 }
 
-.login-caixa label {
+.login-box label {
     font-weight: bold;
     font-size: 14px;
 }
 
-.login-caixa input {
+.login-box input {
     width: 100%;
     padding: 12px;
     margin-bottom: 8px;
@@ -503,14 +503,14 @@ h2 {
     font-size: 15px;
 }
 
-.login-caixa button {
+.login-box button {
     margin-top: 10px;
     padding: 13px;
 
     border: none;
     border-radius: 8px;
 
-    background-color: var(--vermelho);
+    background-color: var(--red);
     color: white;
 
     font-size: 15px;
@@ -518,25 +518,25 @@ h2 {
     cursor: pointer;
 }
 
-.login-caixa button:hover {
-    background-color: var(--laranja);
-    color: var(--marrom);
+.login-box button:hover {
+    background-color: var(--orange);
+    color: var(--brown);
 }
 
-#aviso-login {
+#login-notice {
     margin-top: 25px;
     padding: 15px;
 
-    background-color: var(--creme);
-    border-left: 4px solid var(--amarelo);
+    background-color: var(--cream);
+    border-left: 4px solid var(--yellow);
     border-radius: 6px;
 
     font-size: 13px;
 }
 
-#aviso-login:target {
-    border-left-color: var(--vermelho);
-    outline: 2px solid var(--amarelo);
+#login-notice:target {
+    border-left-color: var(--red);
+    outline: 2px solid var(--yellow);
 }
 
 
@@ -548,7 +548,7 @@ h2 {
     margin-top: 70px;
     padding: 30px 6%;
 
-    background-color: var(--marrom);
+    background-color: var(--brown);
     border-top: 1px solid #654B40;
 
     display: flex;
@@ -556,7 +556,7 @@ h2 {
     align-items: center;
     gap: 20px;
 
-    color: var(--creme);
+    color: var(--cream);
     font-size: 13px;
 }
 
@@ -567,7 +567,7 @@ h2 {
 }
 
 .footer-logo strong {
-    color: var(--amarelo);
+    color: var(--yellow);
 }
 
 .footer-links {
@@ -576,19 +576,19 @@ h2 {
 }
 
 .footer-links a:hover {
-    color: var(--amarelo);
+    color: var(--yellow);
 }
 
 
 /* =========================
-   RESPONSIVIDADE
+   RESPONSIVE DESIGN
 ========================= */
 
 /* TABLET */
 
 @media (max-width: 900px) {
 
-    .categorias-lista {
+    .category-list {
         grid-template-columns: repeat(3, 1fr);
     }
 
@@ -596,12 +596,12 @@ h2 {
         grid-template-columns: repeat(2, 1fr);
     }
 
-    .como-funciona {
+    .how-it-works {
         grid-template-columns: 1fr;
     }
 }
 
-/* CELULAR */
+/* MOBILE */
 
 @media (max-width: 600px) {
 
@@ -633,22 +633,22 @@ h2 {
         font-size: 16px;
     }
 
-    .busca {
+    .search {
         flex-wrap: wrap;
         padding: 8px;
     }
 
-    .busca input {
+    .search input {
         min-width: 0;
         width: 60%;
     }
 
-    .busca button {
+    .search button {
         width: 100%;
     }
 
-    .categorias,
-    .destaques {
+    .categories,
+    .featured {
         padding-left: 5%;
         padding-right: 5%;
     }
@@ -662,7 +662,7 @@ h2 {
         font-size: 25px;
     }
 
-    .categorias-lista {
+    .category-list {
         grid-template-columns: repeat(2, 1fr);
     }
 
@@ -670,17 +670,17 @@ h2 {
         grid-template-columns: 1fr;
     }
 
-    .como-funciona {
+    .how-it-works {
         margin-left: 5%;
         margin-right: 5%;
         padding: 35px 25px;
     }
 
-    .login-pagina {
+    .login-page {
         padding: 40px 5%;
     }
 
-    .login-caixa {
+    .login-box {
         padding: 25px 20px;
     }
 

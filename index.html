@@ -1,6 +1,6 @@
 
 <!DOCTYPE html>
-<html lang="pt-BR">
+<html lang="en">
 
 <head>
     <meta charset="UTF-8">
@@ -13,7 +13,7 @@
 
 <body>
 
-    <!-- CABEÇALHO -->
+    <!-- HEADER -->
     <header class="header">
 
         <a class="logo" href="index.html">
@@ -23,13 +23,13 @@
 
         <nav class="nav">
 
-            <a href="index.html" class="ativo">Início</a>
+            <a href="index.html" class="active">Home</a>
 
-            <a href="Estabelecimentos/estabelecimentos.html">
-                Estabelecimentos
+            <a href="restaurants/restaurants.html">
+                Restaurants
             </a>
 
-            <a href="paginas/login.html">Login</a>
+            <a href="pages/login.html">Login</a>
 
         </nav>
 
@@ -37,33 +37,31 @@
 
     <main>
 
-        <!-- APRESENTAÇÃO -->
+        <!-- INTRODUCTION -->
         <section class="hero">
 
-            <div class="hero-texto">
+            <div class="hero-text">
 
                 <span class="tag">
-                    🍴 Alimentação no campus
+                    🍴 Campus dining
                 </span>
 
                 <h1>
-                    Comida no campus
-                    <span>sem peregrinação.</span>
+                    Campus food
+                    <span>without the hassle.</span>
                 </h1>
 
                 <p>
-                    Descubra onde comer, conheça os
-                    estabelecimentos e explore seus
-                    cardápios em um só lugar.
+                    Discover where to eat, explore restaurants and browse their menus in one place.
                 </p>
 
-                <div class="busca">
+                <div class="search">
 
                     <span aria-hidden="true">📍</span>
 
-                    <a class="botao-card"
-                       href="Estabelecimentos/estabelecimentos.html">
-                        Explorar estabelecimentos →
+                    <a class="card-button"
+                       href="restaurants/restaurants.html">
+                        Explore restaurants →
                     </a>
 
                 </div>
@@ -72,74 +70,74 @@
 
         </section>
 
-        <!-- CATEGORIAS -->
-        <section class="categorias">
+        <!-- CATEGORIES -->
+        <section class="categories">
 
             <div class="section-top">
 
                 <div>
-                    <span class="mini-titulo">
-                        ENCONTRE RAPIDAMENTE
+                    <span class="eyebrow">
+                        QUICK DISCOVERY
                     </span>
 
-                    <h2>O que você quer comer?</h2>
+                    <h2>What would you like to eat?</h2>
                 </div>
 
             </div>
 
-            <div class="categorias-lista">
+            <div class="category-list">
 
-                <!-- ATÉ R$ 10 -->
-                <a href="paginas/categorias.html#ate-10"
-                   class="categoria">
+                <!-- UP TO BRL 10 -->
+                <a href="pages/categories.html#up-to-10"
+                   class="category">
 
-                    <span class="categoria-icon">💰</span>
-                    <span>Até R$ 10</span>
-
-                </a>
-
-                <!-- ALMOÇO -->
-                <a href="paginas/categorias.html#almoco"
-                   class="categoria">
-
-                    <span class="categoria-icon">🍛</span>
-                    <span>Almoço</span>
+                    <span class="category-icon">💰</span>
+                    <span>Up to BRL 10</span>
 
                 </a>
 
-                <!-- CAFÉ -->
-                <a href="paginas/categorias.html#cafe"
-                   class="categoria">
+                <!-- LUNCH -->
+                <a href="pages/categories.html#lunch"
+                   class="category">
 
-                    <span class="categoria-icon">☕</span>
-                    <span>Café</span>
-
-                </a>
-
-                <!-- LANCHES -->
-                <a href="paginas/categorias.html#lanches"
-                   class="categoria">
-
-                    <span class="categoria-icon">🥪</span>
-                    <span>Lanches</span>
+                    <span class="category-icon">🍛</span>
+                    <span>Lunch</span>
 
                 </a>
 
-                <!-- DOCES -->
-                <a href="paginas/categorias.html#doces"
-                   class="categoria">
+                <!-- COFFEE -->
+                <a href="pages/categories.html#coffee"
+                   class="category">
 
-                    <span class="categoria-icon">🍰</span>
-                    <span>Doces</span>
+                    <span class="category-icon">☕</span>
+                    <span>Coffee</span>
 
                 </a>
 
-                <!-- BEBIDAS -->
-                <a href="paginas/categorias.html#bebidas"
-                   class="categoria">
+                <!-- SNACKS -->
+                <a href="pages/categories.html#snacks"
+                   class="category">
 
-                    <span class="categoria-icon">🥤</span>
-                    <span>Bebidas</span>
+                    <span class="category-icon">🥪</span>
+                    <span>Snacks</span>
+
+                </a>
+
+                <!-- SWEETS -->
+                <a href="pages/categories.html#sweets"
+                   class="category">
+
+                    <span class="category-icon">🍰</span>
+                    <span>Sweets</span>
+
+                </a>
+
+                <!-- DRINKS -->
+                <a href="pages/categories.html#drinks"
+                   class="category">
+
+                    <span class="category-icon">🥤</span>
+                    <span>Drinks</span>
 
                 </a>
 
@@ -147,66 +145,66 @@
 
         </section>
 
-        <!-- ESTABELECIMENTOS -->
-        <section class="destaques">
+        <!-- RESTAURANTS -->
+        <section class="featured">
 
             <div class="section-top">
 
                 <div>
-                    <span class="mini-titulo">
-                        ONDE COMER
+                    <span class="eyebrow">
+                        WHERE TO EAT
                     </span>
 
-                    <h2>Estabelecimentos em destaque</h2>
+                    <h2>Featured Restaurants</h2>
                 </div>
 
-                <a class="ver-todos"
-                   href="Estabelecimentos/estabelecimentos.html">
-                    Ver todos →
+                <a class="view-all"
+                   href="restaurants/restaurants.html">
+                    View all →
                 </a>
 
             </div>
 
             <div class="cards">
 
-                <!-- CANTINA CENTRAL -->
-                <a class="link-card"
-                   href="Cardápio/cardapio.html"
-                   aria-label="Ver cardápio da Cantina Central">
+                <!-- CENTRAL CANTEEN -->
+                <a class="card-link"
+                   href="menus/central-canteen.html"
+                   aria-label="View Central Canteen Menu">
 
-                    <article class="card-estabelecimento">
+                    <article class="restaurant-card">
 
-                        <div class="imagem-card">🏪</div>
+                        <div class="card-image">🏪</div>
 
-                        <div class="card-conteudo">
+                        <div class="card-content">
 
-                            <div class="card-topo">
+                            <div class="card-header">
 
                                 <div>
-                                    <span class="categoria-card">
-                                        Lanches
+                                    <span class="category-badge">
+                                        Snacks
                                     </span>
 
-                                    <h3>Cantina Central</h3>
+                                    <h3>Central Canteen</h3>
                                 </div>
 
-                                <span class="status aberto">
-                                    ● Aberto
+                                <span class="status open">
+                                    ● Open
                                 </span>
 
                             </div>
 
-                            <p class="localizacao">
-                                📍 Bloco Central
+                            <p class="location">
+                                📍 Central Building
                             </p>
 
                             <div class="card-info">
-                                <span>💰 R$</span>
-                                <span>🥪 Lanches</span>
+                                <span>💰 BRL</span>
+                                <span>🥪 Snacks</span>
                             </div>
 
-                            <span class="botao-card">
-                                Ver cardápio
+                            <span class="card-button">
+                                View Menu
                             </span>
 
                         </div>
@@ -215,44 +213,44 @@
 
                 </a>
 
-                <!-- CAFÉ UNIVERSITÁRIO -->
-                <a class="link-card"
-                   href="Cardápio/cafe-universitario.html"
-                   aria-label="Ver cardápio do Café Universitário">
+                <!-- UNIVERSITY CAFE -->
+                <a class="card-link"
+                   href="menus/university-cafe.html"
+                   aria-label="View University Café Menu">
 
-                    <article class="card-estabelecimento">
+                    <article class="restaurant-card">
 
-                        <div class="imagem-card">☕</div>
+                        <div class="card-image">☕</div>
 
-                        <div class="card-conteudo">
+                        <div class="card-content">
 
-                            <div class="card-topo">
+                            <div class="card-header">
 
                                 <div>
-                                    <span class="categoria-card">
-                                        Café
+                                    <span class="category-badge">
+                                        Coffee
                                     </span>
 
-                                    <h3>Café Universitário</h3>
+                                    <h3>University Café</h3>
                                 </div>
 
-                                <span class="status aberto">
-                                    ● Aberto
+                                <span class="status open">
+                                    ● Open
                                 </span>
 
                             </div>
 
-                            <p class="localizacao">
-                                📍 Bloco A
+                            <p class="location">
+                                📍 Building A
                             </p>
 
                             <div class="card-info">
-                                <span>💰 R$</span>
-                                <span>☕ Café</span>
+                                <span>💰 BRL</span>
+                                <span>☕ Coffee</span>
                             </div>
 
-                            <span class="botao-card">
-                                Ver cardápio
+                            <span class="card-button">
+                                View Menu
                             </span>
 
                         </div>
@@ -261,44 +259,44 @@
 
                 </a>
 
-                <!-- RESTAURANTE CAMPUS -->
-                <a class="link-card"
-                   href="Cardápio/restaurante-campus.html"
-                   aria-label="Ver cardápio do Restaurante Campus">
+                <!-- CAMPUS RESTAURANT -->
+                <a class="card-link"
+                   href="menus/campus-restaurant.html"
+                   aria-label="View Campus Restaurant Menu">
 
-                    <article class="card-estabelecimento">
+                    <article class="restaurant-card">
 
-                        <div class="imagem-card">🍛</div>
+                        <div class="card-image">🍛</div>
 
-                        <div class="card-conteudo">
+                        <div class="card-content">
 
-                            <div class="card-topo">
+                            <div class="card-header">
 
                                 <div>
-                                    <span class="categoria-card">
-                                        Almoço
+                                    <span class="category-badge">
+                                        Lunch
                                     </span>
 
-                                    <h3>Restaurante Campus</h3>
+                                    <h3>Campus Restaurant</h3>
                                 </div>
 
-                                <span class="status fechado">
-                                    ● Fechado
+                                <span class="status closed">
+                                    ● Closed
                                 </span>
 
                             </div>
 
-                            <p class="localizacao">
-                                📍 Centro Acadêmico
+                            <p class="location">
+                                📍 Academic Center
                             </p>
 
                             <div class="card-info">
-                                <span>💰 R$ 3 a R$ 22</span>
-                                <span>🍛 Almoço</span>
+                                <span>💰 BRL 3 - BRL 22</span>
+                                <span>🍛 Lunch</span>
                             </div>
 
-                            <span class="botao-card">
-                                Ver cardápio
+                            <span class="card-button">
+                                View Menu
                             </span>
 
                         </div>
@@ -310,77 +308,69 @@
             </div>
 
             <p>
-                * Informações e status ilustrativos
-                para demonstração acadêmica.
+                * Information and availability are illustrative for academic demonstration.
             </p>
 
         </section>
 
-        <!-- COMO FUNCIONA -->
-        <section class="como-funciona">
+        <!-- HOW IT WORKS -->
+        <section class="how-it-works">
 
-            <div class="como-texto">
+            <div class="how-it-works-text">
 
-                <span class="mini-titulo">
-                    SIMPLES ASSIM
+                <span class="eyebrow">
+                    IT IS THAT SIMPLE
                 </span>
 
                 <h2>
-                    Encontre sua comida
-                    em poucos passos.
+                    Find your food in a few simple steps.
                 </h2>
 
                 <p>
-                    O Campus Food reúne opções
-                    de alimentação da faculdade
-                    em um só lugar.
+                    CampusFood brings university dining options together in one place.
                 </p>
 
             </div>
 
-            <div class="passos">
+            <div class="steps">
 
-                <div class="passo">
+                <div class="step">
 
                     <span>01</span>
 
                     <div>
-                        <h3>Escolha o local</h3>
+                        <h3>Choose a restaurant</h3>
 
                         <p>
-                            Encontre um estabelecimento
-                            dentro do campus.
+                            Find a dining establishment on campus.
                         </p>
                     </div>
 
                 </div>
 
-                <div class="passo">
+                <div class="step">
 
                     <span>02</span>
 
                     <div>
-                        <h3>Veja o cardápio</h3>
+                        <h3>Browse the menu</h3>
 
                         <p>
-                            Confira os produtos
-                            e suas categorias.
+                            Explore products and their categories.
                         </p>
                     </div>
 
                 </div>
 
-                <div class="passo">
+                <div class="step">
 
                     <span>03</span>
 
                     <div>
-                        <h3>Confira o preço</h3>
+                        <h3>Check the price</h3>
 
                         <p>
-                            Consulte preços,
-                            localização e informações
-                            demonstrativas.
+                            View illustrative prices, locations and other information.
                         </p>
                     </div>
 
@@ -392,7 +382,7 @@
 
     </main>
 
-    <!-- RODAPÉ -->
+    <!-- FOOTER -->
     <footer class="footer">
 
         <a class="footer-logo" href="index.html">
@@ -400,18 +390,18 @@
         </a>
 
         <p>
-            Projeto acadêmico - Campus Food | UNIESP
+            Academic Project - CampusFood | UNIESP
         </p>
 
         <div class="footer-links">
 
-            <a href="index.html">Início</a>
+            <a href="index.html">Home</a>
 
-            <a href="Estabelecimentos/estabelecimentos.html">
-                Estabelecimentos
+            <a href="restaurants/restaurants.html">
+                Restaurants
             </a>
 
-            <a href="paginas/login.html">Login</a>
+            <a href="pages/login.html">Login</a>
 
         </div>
 

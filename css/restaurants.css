@@ -1,23 +1,23 @@
 
 /* =========================================
-   CAMPUS FOOD - ESTABELECIMENTOS
+   CAMPUS FOOD - RESTAURANTS
 ========================================= */
 
-.pagina-estabelecimentos {
-    background-color: var(--creme);
-    color: var(--marrom);
+.restaurants-page {
+    background-color: var(--cream);
+    color: var(--brown);
 }
 
 /* =========================================
-   ACESSIBILIDADE
+   ACCESSIBILITY
 ========================================= */
 
-.pagina-estabelecimentos a:focus-visible {
-    outline: 3px solid var(--vermelho);
+.restaurants-page a:focus-visible {
+    outline: 3px solid var(--red);
     outline-offset: 4px;
 }
 
-.pular-conteudo {
+.skip-link {
     position: absolute;
     top: 8px;
     left: 8px;
@@ -26,66 +26,66 @@
     padding: 12px 16px;
     border-radius: 8px;
 
-    background-color: var(--marrom);
+    background-color: var(--brown);
     color: white;
 
     transform: translateY(-160%);
 }
 
-.pular-conteudo:focus {
+.skip-link:focus {
     transform: translateY(0);
 }
 
 /* =========================================
-   NAVEGAÇÃO
+   NAVIGATION
 ========================================= */
 
-.pagina-estabelecimentos .nav a,
-.pagina-estabelecimentos .footer-links a {
+.restaurants-page .nav a,
+.restaurants-page .footer-links a {
     display: inline-flex;
     align-items: center;
     min-height: 44px;
 }
 
-.pagina-estabelecimentos .nav a:hover,
-.pagina-estabelecimentos .nav .ativo {
-    color: var(--vermelho);
+.restaurants-page .nav a:hover,
+.restaurants-page .nav .active {
+    color: var(--red);
     text-decoration: underline;
     text-underline-offset: 7px;
 }
 
-.pagina-estabelecimentos .footer-links a:hover {
-    color: var(--amarelo);
+.restaurants-page .footer-links a:hover {
+    color: var(--yellow);
 }
 
 /* =========================================
-   CONTEÚDO PRINCIPAL
+   MAIN CONTENT
 ========================================= */
 
-.estabelecimentos-conteudo {
+.restaurants-content {
     max-width: 900px;
     margin: 0 auto;
     padding: 48px 24px 0;
 }
 
-.estabelecimentos-introducao {
+.restaurants-intro {
     margin-bottom: 40px;
 }
 
-.estabelecimentos-introducao .tag {
-    color: var(--marrom);
-    background-color: var(--amarelo);
-    border: 1px solid var(--laranja);
+.restaurants-intro .tag {
+    color: var(--brown);
+    background-color: var(--yellow);
+    border: 1px solid var(--orange);
 }
 
-.estabelecimentos-introducao h1 {
+.restaurants-intro h1 {
     font-size: clamp(30px, 5vw, 44px);
     line-height: 1.15;
     margin-bottom: 16px;
-    color: var(--marrom);
+    color: var(--brown);
 }
 
-.estabelecimentos-introducao h1::after {
+.restaurants-intro h1::after {
     content: "";
     display: block;
 
@@ -94,14 +94,14 @@
     margin-top: 16px;
 
     border-radius: 4px;
-    background-color: var(--laranja);
+    background-color: var(--orange);
 }
 
-.aviso-prototipo {
+.prototype-notice {
     margin-top: 24px;
     padding: 16px;
 
-    border-left: 4px solid var(--laranja);
+    border-left: 4px solid var(--orange);
     border-radius: 0 8px 8px 0;
 
     background-color: white;
@@ -109,32 +109,32 @@
 }
 
 /* =========================================
-   CABEÇALHO DA LISTA
+   LIST HEADER
 ========================================= */
 
-.estabelecimentos-cabecalho {
+.restaurants-header {
     margin-bottom: 24px;
 }
 
-.estabelecimentos-cabecalho .mini-titulo {
-    color: var(--vermelho);
+.restaurants-header .eyebrow {
+    color: var(--red);
 }
 
-.estabelecimentos-cabecalho p {
+.restaurants-header p {
     margin-top: 8px;
 }
 
 /* =========================================
-   CARDS DOS ESTABELECIMENTOS
+   RESTAURANT CARDS
 ========================================= */
 
-.estabelecimentos-lista {
+.restaurants-list {
     display: flex;
     flex-direction: column;
     gap: 24px;
 }
 
-.estabelecimento {
+.restaurant {
     padding: 32px;
 
     background-color: white;
@@ -145,26 +145,26 @@
     transition: 0.2s;
 }
 
-.estabelecimento:hover {
-    border-color: var(--laranja);
+.restaurant:hover {
+    border-color: var(--orange);
     box-shadow: 0 8px 22px rgba(56, 37, 31, 0.10);
 }
 
-.estabelecimento h3 {
-    color: var(--marrom);
+.restaurant h3 {
+    color: var(--brown);
     font-size: 24px;
     line-height: 1.25;
 }
 
-.estabelecimento-descricao {
+.restaurant-description {
     margin-top: 12px;
 }
 
 /* =========================================
-   AVALIAÇÕES
+   RATINGS
 ========================================= */
 
-.estabelecimento-avaliacao {
+.restaurant-rating {
     display: flex;
     align-items: center;
     flex-wrap: wrap;
@@ -174,39 +174,39 @@
     font-size: 14px;
 }
 
-.estrelas {
+.stars {
     padding: 2px 8px;
     border-radius: 6px;
 
-    color: var(--amarelo);
-    background-color: var(--marrom);
+    color: var(--yellow);
+    background-color: var(--brown);
 
     font-size: 24px;
     letter-spacing: 2px;
 }
 
 /* =========================================
-   LOCALIZAÇÃO, HORÁRIO E STATUS
+   LOCATION, HOURS AND STATUS
 ========================================= */
 
-.estabelecimento-dados {
+.restaurant-info {
     margin: 20px 0 24px;
 }
 
-.estabelecimento-dados > div + div {
+.restaurant-info > div + div {
     margin-top: 16px;
 }
 
-.estabelecimento-dados dt {
+.restaurant-info dt {
     font-weight: bold;
     font-size: 14px;
 }
 
-.estabelecimento-dados dd {
+.restaurant-info dd {
     margin: 4px 0 0;
 }
 
-.estabelecimento-status {
+.restaurant-status {
     display: inline-block;
 
     padding: 6px 12px;
@@ -216,34 +216,34 @@
     font-size: 14px;
 }
 
-/* Verde para indicar aberto */
+/* Green indicates open */
 
-.status-aberto {
+.status-open {
     color: #27663D;
     background-color: #E6F2E8;
     border-left: 3px solid #27663D;
 }
 
-/* Vermelho para indicar fechado */
+/* Red indicates closed */
 
-.status-fechado {
+.status-closed {
     color: #9B2921;
     background-color: #FCE9E6;
-    border-left: 3px solid var(--vermelho);
+    border-left: 3px solid var(--red);
 }
 
 /* =========================================
-   BOTÃO VER CARDÁPIO
+   VIEW MENU BUTTON
 ========================================= */
 
-.pagina-estabelecimentos .botao-card {
+.restaurants-page .card-button {
     display: block;
     min-height: 48px;
     padding: 12px 20px;
 
     border-radius: 9px;
 
-    background-color: var(--vermelho);
+    background-color: var(--red);
     color: white;
 
     text-align: center;
@@ -255,37 +255,37 @@
     transition: 0.2s;
 }
 
-.pagina-estabelecimentos .botao-card:hover {
-    background-color: var(--laranja);
-    color: var(--marrom);
+.restaurants-page .card-button:hover {
+    background-color: var(--orange);
+    color: var(--brown);
 
     box-shadow: 0 4px 12px rgba(56, 37, 31, 0.15);
 }
 
 /* =========================================
-   RESPONSIVIDADE
+   RESPONSIVE DESIGN
 ========================================= */
 
 @media (max-width: 600px) {
 
-    .estabelecimentos-conteudo {
+    .restaurants-content {
         padding: 32px 5% 0;
     }
 
-    .estabelecimento {
+    .restaurant {
         padding: 24px 20px;
     }
 
-    .estabelecimento h3 {
+    .restaurant h3 {
         font-size: 22px;
     }
 
-    .pagina-estabelecimentos .nav {
+    .restaurants-page .nav {
         flex-wrap: wrap;
         gap: 8px 18px;
     }
 
-    .pagina-estabelecimentos .footer-links {
+    .restaurants-page .footer-links {
         flex-wrap: wrap;
         justify-content: center;
     }

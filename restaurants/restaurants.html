@@ -1,0 +1,295 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Restaurants | Campus Food</title>
+
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/restaurants.css">
+</head>
+
+<body class="restaurants-page">
+
+    <!-- ACCESSIBILITY -->
+    <a class="skip-link" href="#content">
+        Skip to content
+    </a>
+
+    <!-- HEADER -->
+    <header class="header">
+
+        <a class="logo" href="../index.html"
+           aria-label="CampusFood - Home">
+
+            <span class="logo-icon" aria-hidden="true">🥗</span>
+            <span>Campus <strong>Food</strong></span>
+        </a>
+
+        <nav class="nav" aria-label="Main navigation">
+
+            <a href="../index.html">Home</a>
+
+            <a href="restaurants.html"
+               class="active"
+               aria-current="page">
+                Restaurants
+            </a>
+
+            <a href="../pages/login.html">Login</a>
+
+        </nav>
+
+    </header>
+
+    <!-- MAIN CONTENT -->
+    <main id="content" class="restaurants-content">
+
+        <div class="restaurants-intro">
+
+            <span class="tag">Dining at UNIESP</span>
+
+            <h1>Where to eat on campus?</h1>
+
+            <p>
+                Explore dining establishments and find your next food stop.
+            </p>
+
+            <p class="prototype-notice">
+                <strong>Academic prototype:</strong>
+                Names, descriptions, ratings, locations, opening hours, prices and availability are illustrative.
+            </p>
+
+        </div>
+
+        <!-- RESTAURANT LIST -->
+        <section aria-labelledby="titulo-destaques">
+
+            <div class="restaurants-header">
+
+                <span class="eyebrow">
+                    HOMEPAGE HIGHLIGHTS
+                </span>
+
+                <h2 id="featured-title">
+                    Featured Restaurants
+                </h2>
+
+                <p>
+                    Select a restaurant to view its menu.
+                </p>
+
+            </div>
+
+            <div class="restaurants-list">
+
+                <!-- CENTRAL CANTEEN -->
+                <a class="restaurant-link"
+                   href="../menus/central-canteen.html"
+                   aria-label="View Central Canteen Menu">
+
+                    <article class="restaurant"
+                             aria-labelledby="nome-cantina">
+
+                        <h3 id="canteen-name">
+                            Central Canteen
+                        </h3>
+
+                        <p class="restaurant-description">
+                            Savory snacks, sandwiches and drinks for a quick break between classes.
+                        </p>
+
+                        <p class="restaurant-rating">
+                            <span class="stars" aria-hidden="true">
+                                ★★★★☆
+                            </span>
+                            <span>Illustrative rating: 4 out of 5</span>
+                        </p>
+
+                        <dl class="restaurant-info">
+
+                            <div>
+                                <dt>Location</dt>
+                                <dd>Central Building</dd>
+                            </div>
+
+                            <div>
+                                <dt>Opening Hours</dt>
+                                <dd>
+                                    Monday to Friday, from <time datetime="07:00">7:00 AM</time>
+                                    to <time datetime="21:00">9:00 PM</time>
+                                </dd>
+                            </div>
+
+                            <div>
+                                <dt>Illustrative Status</dt>
+                                <dd>
+                                    <span class="restaurant-status status-open">
+                                        Open
+                                    </span>
+                                </dd>
+                            </div>
+
+                        </dl>
+
+                        <span class="card-button">
+                            View Menu
+                        </span>
+
+                    </article>
+
+                </a>
+
+                <!-- UNIVERSITY CAFE -->
+                <a class="restaurant-link"
+                   href="../menus/university-cafe.html"
+                   aria-label="View University Café Menu">
+
+                    <article class="restaurant"
+                             aria-labelledby="nome-cafe">
+
+                        <h3 id="cafe-name">
+                            University Café
+                        </h3>
+
+                        <p class="restaurant-description">
+                            Coffee, cakes and light snacks for studying and socializing.
+                        </p>
+
+                        <p class="restaurant-rating">
+                            <span class="stars" aria-hidden="true">
+                                ★★★★★
+                            </span>
+                            <span>Illustrative rating: 5 out of 5</span>
+                        </p>
+
+                        <dl class="restaurant-info">
+
+                            <div>
+                                <dt>Location</dt>
+                                <dd>Building A</dd>
+                            </div>
+
+                            <div>
+                                <dt>Opening Hours</dt>
+                                <dd>
+                                    Monday to Friday, from <time datetime="08:00">8:00 AM</time>
+                                    to <time datetime="21:00">9:00 PM</time>
+                                </dd>
+                            </div>
+
+                            <div>
+                                <dt>Illustrative Status</dt>
+                                <dd>
+                                    <span class="restaurant-status status-open">
+                                        Open
+                                    </span>
+                                </dd>
+                            </div>
+
+                        </dl>
+
+                        <span class="card-button">
+                            View Menu
+                        </span>
+
+                    </article>
+
+                </a>
+
+                <!-- CAMPUS RESTAURANT -->
+                <a class="restaurant-link"
+                   href="../menus/campus-restaurant.html"
+                   aria-label="View Campus Restaurant Menu">
+
+                    <article class="restaurant"
+                             aria-labelledby="nome-restaurante">
+
+                        <h3 id="restaurant-name">
+                            Campus Restaurant
+                        </h3>
+
+                        <p class="restaurant-description">
+                            Full meals and lunch options for students spending the day on campus.
+                        </p>
+
+                        <p class="restaurant-rating">
+                            <span class="stars" aria-hidden="true">
+                                ★★★★☆
+                            </span>
+                            <span>Illustrative rating: 4 out of 5</span>
+                        </p>
+
+                        <dl class="restaurant-info">
+
+                            <div>
+                                <dt>Location</dt>
+                                <dd>Academic Center</dd>
+                            </div>
+
+                            <div>
+                                <dt>Opening Hours</dt>
+                                <dd>
+                                    Monday to Friday, from <time datetime="11:00">11:00 AM</time>
+                                    to <time datetime="14:00">2:00 PM</time>
+                                </dd>
+                            </div>
+
+                            <div>
+                                <dt>Illustrative Status</dt>
+                                <dd>
+                                    <span class="restaurant-status status-closed">
+                                        Closed
+                                    </span>
+                                </dd>
+                            </div>
+
+                        </dl>
+
+                        <span class="card-button">
+                            View Menu
+                        </span>
+
+                    </article>
+
+                </a>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+
+        <a class="footer-logo" href="../index.html">
+            🥗 Campus <strong>Food</strong>
+        </a>
+
+        <p>Academic Project - CampusFood | UNIESP</p>
+
+        <nav class="footer-links" aria-label="Footer navigation">
+
+            <a href="../index.html">
+                Home
+            </a>
+
+            <a href="restaurants.html"
+               aria-current="page">
+                Restaurants
+            </a>
+
+            <a href="../pages/login.html">
+                Login
+            </a>
+
+        </nav>
+
+    </footer>
+
+</body>
+</html>
